@@ -14,7 +14,10 @@ using namespace std;
 
 int main()
 {
-    int const CTotal = 16500;
+    int CTotal;
+    cout << "Please enter the total amount of cusomer" << endl;
+    cin >> CTotal;
+
     int const CCitrus = CTotal * 0.58, CTwice = CTotal * 0.15;
 
     cout << "Out of the " << CTotal << " customers, the amount who purchase one or more drink is " << CTwice << " and the amount who prefer citrus flavor is " << CCitrus;
